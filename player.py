@@ -8,4 +8,6 @@ class Player:
     
     def hentPoeng (self):
         return self._poeng
+  
+  
     
